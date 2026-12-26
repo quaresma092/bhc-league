@@ -1216,6 +1216,15 @@
       "team": "bel",
       "name": "Vladislav Zakirov",
       "position": "F"
+    },
+    {
+      "id": "bel-strenkovsky-sevastyan",
+      "team": "bel",
+      "name": "Sevastyan Strenkovsky",
+      "position": "G",
+      "born": 2007,
+      "previousClub": "MHK Belgorod",
+      "ep": "https://www.eliteprospects.com/player/1017926/sevastyan-strenkovsky"
     }
   ],
   "games": [
