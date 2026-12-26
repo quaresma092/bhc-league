@@ -1182,7 +1182,10 @@
       "id": "bel-zhilov-sergei",
       "team": "bel",
       "name": "Sergei Zhilov",
-      "position": "F"
+      "position": "F",
+      "born": 1998,
+      "previousClub": "Yükselis SK",
+      "ep": "https://www.eliteprospects.com/player/320900/sergei-zhilov"
     },
     {
       "id": "bel-dziuba-maksim",
@@ -1193,14 +1196,20 @@
     {
       "id": "bel-storozhev-dimitrii",
       "team": "bel",
-      "name": "Dimitrii Storozhev",
-      "position": "F"
+      "name": "Dmitri Storozhev",
+      "position": "D",
+      "born": 2000,
+      "previousClub": "Sherdor Samarkand",
+      "ep": "https://www.eliteprospects.com/player/451353/dmitri-storozhev"
     },
     {
       "id": "bel-kamalov-tamerlan",
       "team": "bel",
       "name": "Tamerlan Kamalov",
-      "position": "F"
+      "position": "F",
+      "born": 2007,
+      "previousClub": "North York Renegades",
+      "ep": "https://www.eliteprospects.com/player/1101181/tamerlan-kamalov"
     },
     {
       "id": "bel-zakirov-vladislav",
