@@ -1754,7 +1754,8 @@
           "team": "bel",
           "scorer": "bel-zhilov-sergei",
           "assists": [
-            "bel-kosarev-daniil"
+            "bel-kosarev-daniil",
+            "bel-monakhov-georgii"
           ],
           "strength": "EV"
         },
@@ -1904,9 +1905,10 @@
           "period": 2,
           "time": "12:13",
           "team": "bel",
-          "scorer": "bel-zhilov-sergei",
+          "scorer": "bel-sukhar-arsenii",
           "assists": [
-            "bel-sukhar-arsenii"
+            "bel-zhilov-sergei",
+            "bel-kosarev-daniil"
           ],
           "strength": "EV"
         },
