@@ -32,7 +32,7 @@
     "status": "preseason",
     "notes": "Round 1 was played 29 October – 1 November 2026 in Sarajevo. Round 2 moves to December and Round 3 to January; host city Novi Sad or Istanbul, exact dates TBA. Play-offs in February or March 2027, dates and venue TBA."
   },
-  "updated": "2026-11-02",
+  "updated": "2026-12-26",
   "teams": [
     {
       "id": "nsd",
@@ -1177,6 +1177,36 @@
       "name": "Arman Bajramovic",
       "position": "G",
       "born": 2009
+    },
+    {
+      "id": "bel-zhilov-sergei",
+      "team": "bel",
+      "name": "Sergei Zhilov",
+      "position": "F"
+    },
+    {
+      "id": "bel-dziuba-maksim",
+      "team": "bel",
+      "name": "Maksim Dziuba",
+      "position": "F"
+    },
+    {
+      "id": "bel-storozhev-dimitrii",
+      "team": "bel",
+      "name": "Dimitrii Storozhev",
+      "position": "F"
+    },
+    {
+      "id": "bel-kamalov-tamerlan",
+      "team": "bel",
+      "name": "Tamerlan Kamalov",
+      "position": "F"
+    },
+    {
+      "id": "bel-zakirov-vladislav",
+      "team": "bel",
+      "name": "Vladislav Zakirov",
+      "position": "F"
     }
   ],
   "games": [
@@ -1680,13 +1710,287 @@
     },
     {
       "id": "G004",
-      "date": "",
-      "time": "",
+      "date": "2026-12-05",
+      "time": "21:15",
       "venue": "Sarajevo",
       "round": "Round 1",
       "home": "sar",
       "away": "bel",
-      "status": "postponed"
+      "status": "final",
+      "result": "REG",
+      "sheetNo": 6,
+      "score": {
+        "home": {
+          "periods": [
+            1,
+            3,
+            0
+          ],
+          "total": 4
+        },
+        "away": {
+          "periods": [
+            1,
+            3,
+            1
+          ],
+          "total": 5
+        }
+      },
+      "events": [
+        {
+          "type": "goal",
+          "period": 1,
+          "time": "07:49",
+          "team": "bel",
+          "scorer": "bel-zhilov-sergei",
+          "assists": [
+            "bel-kosarev-daniil"
+          ],
+          "strength": "EV"
+        },
+        {
+          "type": "goal",
+          "period": 1,
+          "time": "10:40",
+          "team": "sar",
+          "scorer": "sar-krehic-tarik",
+          "assists": [
+            "sar-mrkva-tarik",
+            "sar-gakovic-nikko"
+          ],
+          "strength": "EV"
+        },
+        {
+          "type": "penalty",
+          "period": 1,
+          "time": "15:25",
+          "team": "sar",
+          "player": "sar-mingasson-kio",
+          "minutes": 2,
+          "reason": "Too many men"
+        },
+        {
+          "type": "goal",
+          "period": 2,
+          "time": "00:39",
+          "team": "sar",
+          "scorer": "sar-gakovic-nikko",
+          "assists": [
+            "sar-mrkva-tarik"
+          ],
+          "strength": "EV"
+        },
+        {
+          "type": "goal",
+          "period": 2,
+          "time": "01:19",
+          "team": "bel",
+          "scorer": "bel-sukhar-arsenii",
+          "assists": [
+            "bel-dziuba-maksim",
+            "bel-storozhev-dimitrii"
+          ],
+          "strength": "EV"
+        },
+        {
+          "type": "goal",
+          "period": 2,
+          "time": "02:54",
+          "team": "bel",
+          "scorer": "bel-zhilov-sergei",
+          "assists": [
+            "bel-kosarev-daniil"
+          ],
+          "strength": "EV"
+        },
+        {
+          "type": "penalty",
+          "period": 2,
+          "time": "07:43",
+          "team": "bel",
+          "player": "bel-monakhov-georgii",
+          "minutes": 2,
+          "reason": "Delay of game"
+        },
+        {
+          "type": "goal",
+          "period": 2,
+          "time": "09:29",
+          "team": "sar",
+          "scorer": "sar-berkovac-zafar",
+          "assists": [
+            "sar-cordalija-dino"
+          ],
+          "strength": "PP"
+        },
+        {
+          "type": "penalty",
+          "period": 2,
+          "time": "10:09",
+          "team": "sar",
+          "player": "sar-vranesic-benjamin",
+          "minutes": 20,
+          "reason": "Game misconduct"
+        },
+        {
+          "type": "penalty",
+          "period": 2,
+          "time": "10:09",
+          "team": "sar",
+          "player": "sar-dizdarevic-arman",
+          "minutes": 5,
+          "reason": "Unsportsmanlike conduct (major)"
+        },
+        {
+          "type": "penalty",
+          "period": 2,
+          "time": "10:09",
+          "team": "bel",
+          "player": "bel-monakhov-georgii",
+          "minutes": 20,
+          "reason": "Game misconduct"
+        },
+        {
+          "type": "penalty",
+          "period": 2,
+          "time": "10:09",
+          "team": "bel",
+          "player": "bel-zakirov-vladislav",
+          "minutes": 5,
+          "reason": "Unsportsmanlike conduct (major)"
+        },
+        {
+          "type": "penalty",
+          "period": 2,
+          "time": "10:09",
+          "team": "bel",
+          "player": "bel-kuzmin-sergei",
+          "minutes": 2,
+          "reason": "Holding"
+        },
+        {
+          "type": "goal",
+          "period": 2,
+          "time": "11:39",
+          "team": "sar",
+          "scorer": "sar-krehic-tarik",
+          "assists": [
+            "sar-gakovic-nikko",
+            "sar-smajlovic-adnan"
+          ],
+          "strength": "PP"
+        },
+        {
+          "type": "penalty",
+          "period": 2,
+          "time": "12:07",
+          "team": "bel",
+          "player": "bel-kamalov-tamerlan",
+          "minutes": 2,
+          "reason": "Hooking"
+        },
+        {
+          "type": "goal",
+          "period": 2,
+          "time": "12:13",
+          "team": "bel",
+          "scorer": "bel-zhilov-sergei",
+          "assists": [
+            "bel-sukhar-arsenii"
+          ],
+          "strength": "EV"
+        },
+        {
+          "type": "penalty",
+          "period": 2,
+          "time": "13:00",
+          "team": "bel",
+          "player": "bel-grishunin-maksim",
+          "minutes": 2,
+          "reason": "Tripping"
+        },
+        {
+          "type": "penalty",
+          "period": 2,
+          "time": "13:23",
+          "team": "bel",
+          "player": "bel-kamalov-tamerlan",
+          "minutes": 2,
+          "reason": "Tripping"
+        },
+        {
+          "type": "goal",
+          "period": 3,
+          "time": "19:53",
+          "team": "bel",
+          "scorer": "bel-kamalov-tamerlan",
+          "assists": [
+            "bel-storozhev-dimitrii",
+            "bel-dziuba-maksim"
+          ],
+          "strength": "EV"
+        }
+      ],
+      "lineups": {
+        "home": [
+          "sar-popov-ivan",
+          "sar-cordalija-dino",
+          "sar-mrkva-haris",
+          "sar-krehic-tarik",
+          "sar-viden-emir",
+          "sar-dizdarevic-arman",
+          "sar-gakovic-nikko",
+          "sar-pleho-rijad",
+          "sar-mrkva-tarik",
+          "sar-musovic-eldar",
+          "sar-smajlovic-adnan",
+          "sar-vranesic-benjamin",
+          "sar-koric-dani",
+          "sar-dizdarevic-mak",
+          "sar-mingasson-kio",
+          "sar-berkovac-zafar",
+          "sar-mulabegovic-ali"
+        ],
+        "away": [
+          "bel-yartsev-egor",
+          "bel-nugmanov-egor",
+          "bel-alibegovic-denis",
+          "bel-kuzmin-sergei",
+          "bel-lavrichenko-vladimir",
+          "bel-girichev-ivan",
+          "bel-sarac-petar",
+          "bel-kosarev-daniil",
+          "bel-monakhov-georgii",
+          "bel-sukhar-arsenii",
+          "bel-grishunin-maksim",
+          "bel-garaev-nikita",
+          "bel-klevtsov-german",
+          "bel-kamalov-tamerlan",
+          "bel-dziuba-maksim",
+          "bel-zhilov-sergei",
+          "bel-storozhev-dimitrii",
+          "bel-zakirov-vladislav"
+        ]
+      },
+      "goalies": [
+        {
+          "player": "sar-popov-ivan",
+          "team": "sar",
+          "minutes": 60,
+          "shotsAgainst": 33,
+          "goalsAgainst": 5,
+          "decision": "L"
+        },
+        {
+          "player": "bel-yartsev-egor",
+          "team": "bel",
+          "minutes": 60,
+          "shotsAgainst": 27,
+          "goalsAgainst": 4,
+          "decision": "W"
+        }
+      ]
     },
     {
       "id": "G005",
@@ -2718,9 +3022,9 @@
     },
     {
       "id": "G014",
-      "date": "",
-      "time": "",
-      "venue": "TBA",
+      "date": "2026-12-26",
+      "time": "13:00",
+      "venue": "Sarajevo",
       "round": "Round 2",
       "home": "sar",
       "away": "bel",

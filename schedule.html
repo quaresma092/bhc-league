@@ -76,6 +76,7 @@ a.game:hover{box-shadow:inset 0 0 0 2px var(--red)}
 .away{margin-top:18px;display:grid;grid-template-columns:auto 1fr 1fr;gap:16px;align-items:stretch;background:var(--pale);padding:16px}
 .away .lbl{font-family:var(--display);font-weight:900;text-transform:uppercase;color:var(--blue);font-size:24px;line-height:.95;align-self:center;padding-right:8px}
 .away .lbl small{display:block;font-family:var(--body);font-size:11px;letter-spacing:.24em;color:var(--red);font-weight:600;margin-top:6px}
+.away.one{grid-template-columns:auto minmax(0,1fr)}
 .away .game{margin:0}
 .away .game .t b{color:var(--red);font-size:22px}
 
@@ -84,7 +85,7 @@ a.game:hover{box-shadow:inset 0 0 0 2px var(--red)}
 
 @media (max-width:900px){
   .days{grid-template-columns:1fr 1fr}
-  .away{grid-template-columns:1fr}
+  .away,.away.one{grid-template-columns:1fr}
   .facts{grid-template-columns:1fr 1fr}
   .facts div:nth-child(3){border-left:0;padding-left:0}
 }
@@ -155,13 +156,16 @@ const AWAY=[['ihp','wol','Novi Sad'],['bul','buz','Bulgaria / Turkey']];
 // Тур 1 изменён 30.10: матчи IH Pro Stars отменены, Vukovi – Wolves переносится, Bulgaria – Buzadam сыгран в Сараево.
 // [день 0–3, время, хозяин, гость, номер матча в данных (G00N) — по нему берётся счёт из RES]
 const ROUND_GAMES={0:[[0,'20:00','vuk','bul',1],[1,'18:00','bul','buz',10],[2,'14:00','buz','vuk',2],[2,'18:00','bul','wol',6],[3,'10:00','buz','wol',7]]};
-const ROUND_NOTE={0:'<b>Schedule changed on 30 October.</b> IH Pro Stars games in Round 1 are cancelled. Vukovi – Wolves is postponed, the new date will be announced. Bulgaria Select – Buzadam Jolly moved to Sarajevo (Fri 18:00), Buzadam Jolly – Vukovi to Sat 14:00, Bulgaria Select – Wolves to Sat 18:00.'};
+const ROUND_NOTE={0:'<b>Schedule changed on 30 October.</b> IH Pro Stars games in Round 1 are cancelled. Vukovi – Wolves was moved to 5 December. Bulgaria Select – Buzadam Jolly moved to Sarajevo (Fri 18:00), Buzadam Jolly – Vukovi to Sat 14:00, Bulgaria Select – Wolves to Sat 18:00.'};
+// Отдельные матчи вне уикенда тура: тур → [дата, время, хозяин, гость, id матча, номер протокола, подпись]
+const EXTRA={0:['Sat 5 Dec','21:15','vuk','wol',4,6,'Moved game'],1:['Sat 26 Dec','13:00','vuk','wol',14,7,'First game']};
+const extra=i=>{const e=EXTRA[i];return e?`<div class="away one"><div class="lbl">${e[6]}<small>${e[0]} · Sarajevo</small></div>${game(e[4],e[1],e[2],e[3],'',e[5])}</div>`:''};
 // 12.11: туры 2 и 3 перенесены (декабрь / январь, Нови-Сад или Стамбул), дат пока нет → tba
 const ROUNDS=[{s:'2026-10-29',m:'October',city:'Sarajevo'},{tba:'December',was:'12–15 November'},{tba:'January',was:'17–20 December'}];
 const TBA_CITY='Novi Sad or Istanbul';
 const DOW=['Thu','Fri','Sat','Sun'];
 // Результаты: номер матча → [хозяин, гость, 'OT'|'SO'|'']
-const RES={7:[15,1,''],6:[2,5,''],2:[6,1,''],10:[2,20,''],1:[5,1,'']};
+const RES={4:[4,5,''],7:[15,1,''],6:[2,5,''],2:[6,1,''],10:[2,20,''],1:[5,1,'']};
 
 const team=(k,g,w)=>{const t=T[k];return `<div class="team"><div class="lg">${t.lg?`<img src="${t.lg}" alt="">`:`<i>BA</i>`}</div><div class="nm">${t.n}<small>${t.c}</small></div>${g==null?'':`<b class="g${w?' w':''}">${g}</b>`}</div>`};
 const game=(no,time,h,a,where,label)=>{const r=RES[no];return `<${r?'a href="games/g'+String(no).padStart(3,'0')+'.html"':'div'} class="game" data-t="${h} ${a}"><div class="t"><b>${time}</b><span>Game ${label||no}${where?' · '+where:''}</span></div>${team(h,r&&r[0],r&&r[0]>r[1])}<div class="vs">${r?'FINAL'+(r[2]?' · '+r[2]:''):'VS'}</div>${team(a,r&&r[1],r&&r[1]>r[0])}${r?'<span class="more">Game summary →</span></a>':'</div>'}`};
@@ -172,7 +176,7 @@ ROUNDS.forEach((r,i)=>{
     nav+=`<a href="#round-${i+1}"><div class="k">Round ${i+1}</div><b>${r.tba}</b><span>Dates TBA · ${TBA_CITY}</span></a>`;
     html+=`<section class="round" id="round-${i+1}">
     <div class="round-head"><h2>Round ${i+1}<span>${r.tba}</span></h2><div class="where">Host city<b>${TBA_CITY}</b></div></div>
-    <p class="note" style="margin-top:18px"><b>Rescheduled.</b> Was ${r.was}, now ${r.tba}. Venue, exact dates and game times will be announced soon.</p>
+    <p class="note" style="margin-top:18px"><b>Rescheduled.</b> Was ${r.was}, now ${r.tba}. ${EXTRA[i]?'Other games: venue':'Venue'}, exact dates and game times will be announced soon.</p>${extra(i)}
   </section>`;
     return;
   }
@@ -192,7 +196,7 @@ ROUNDS.forEach((r,i)=>{
   html+=`<section class="round" id="round-${i+1}">
     <div class="round-head"><h2>Round ${i+1}<span>${span(true)}</span></h2><div class="where">Venue<b>${r.city}</b></div></div>
     <div class="days">${days}</div>
-    ${ROUND_NOTE[i]?`<p class="note" style="margin-top:18px">${ROUND_NOTE[i]}</p>`:`<div class="away"><div class="lbl">Away games<small>Dates TBD</small></div>${aw}</div>`}
+    ${ROUND_NOTE[i]?`<p class="note" style="margin-top:18px">${ROUND_NOTE[i]}</p>${extra(i)}`:`<div class="away"><div class="lbl">Away games<small>Dates TBD</small></div>${aw}</div>`}
   </section>`;
 });
 nav+=`<a href="#playoffs"><div class="k">Play-offs</div><b>Feb – Mar</b><span>Dates and venue TBA</span></a>`;

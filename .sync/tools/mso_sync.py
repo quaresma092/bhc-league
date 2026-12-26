@@ -33,10 +33,12 @@ def get(path, q):
 def text(s):
     return html.unescape(re.sub(r'<[^>]+>', ' ', s)).replace('\xa0', ' ').strip()
 
+NAMES = {'bulgaria': 230379, 'buzadam': 230380, 'vukovi': 230378, 'ih pro': 230381, 'wolves': 230382}   # название на MSO → id команды MSO
+
 def mso_games(page):
     """Завершённые матчи: номер протокола → (id команды MSO хозяев, гостей, голы хозяев, гостей, REG|OT|SO, дата)."""
     out, day = {}, ''
-    for kind, row in re.findall(r'<tr class="(day-row|detail[^"]*)">(.*?)</tr>', page, re.S):
+    for kind, row in re.findall(r'<tr class="(day-row|detail[^"]*)"[^>]*>(.*?)</tr>', page, re.S):
         if kind == 'day-row':   # «Friday October 30, 2026» → 2026-10-30
             try: day = datetime.datetime.strptime(text(row), '%A %B %d, %Y').date().isoformat()
             except ValueError: day = ''
@@ -45,6 +47,9 @@ def mso_games(page):
             continue
         num = re.search(r'class="game_datetime"[^>]*>\s*(\d+)\s*-', row)
         teams = re.findall(r'IDTeam=(\d+)', row)
+        if len(teams) < 2:   # с декабря 2026 MSO не даёт id команд в расписании, только названия
+            names = [text(x) for x in re.findall(r'<div class="team-name-wrap">(.*?)</div>', row, re.S)]
+            teams = [NAMES[k] for n in names for k in NAMES if k in n.lower()]
         scores = re.findall(r'<td class="text-center score-col">(.*?)</td>', row, re.S)
         extra = re.search(r'<td class="text-center inning-col">(.*?)</td>', row, re.S)
         if not (num and len(teams) >= 2 and len(scores) == 2):
@@ -84,7 +89,10 @@ def main():
     # 1. счёт матчей
     changed = []
     games = {g['id']: g for g in data['games']}
-    for n, (mh, ma, gh, ga, res, day) in sorted(mso_games(sched).items()):
+    found = mso_games(sched)
+    if not found:
+        log('⚠ на MSO не разобран ни один завершённый матч — похоже, изменилась вёрстка расписания')
+    for n, (mh, ma, gh, ga, res, day) in sorted(found.items()):
         pair = {ours.get(mh), ours.get(ma)}
         g = games.get(f'G{n:03d}')
         if not g or {g['home'], g['away']} != pair:   # номера на MSO могли поменять (перенос, отмена) — ищем по паре команд и дате
