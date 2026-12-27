@@ -51,6 +51,16 @@
    "pim": 0
   },
   {
+   "name": "Georgii Monakhov",
+   "team": "WOL",
+   "pos": "F",
+   "gp": 5,
+   "g": 2,
+   "a": 7,
+   "pts": 9,
+   "pim": 22
+  },
+  {
    "name": "Fatih Taygar",
    "team": "BUZ",
    "pos": "F",
@@ -59,6 +69,26 @@
    "a": 2,
    "pts": 8,
    "pim": 0
+  },
+  {
+   "name": "Daniil Kosarev",
+   "team": "WOL",
+   "pos": "F",
+   "gp": 5,
+   "g": 3,
+   "a": 5,
+   "pts": 8,
+   "pim": 2
+  },
+  {
+   "name": "Sergei Zhilov",
+   "team": "WOL",
+   "pos": "",
+   "gp": 3,
+   "g": 4,
+   "a": 2,
+   "pts": 6,
+   "pim": 5
   },
   {
    "name": "Nikko Gakovic",
@@ -84,7 +114,7 @@
    "name": "Tarik Mrkva",
    "team": "VUK",
    "pos": "F",
-   "gp": 3,
+   "gp": 5,
    "g": 2,
    "a": 3,
    "pts": 5,
@@ -101,24 +131,14 @@
    "pim": 0
   },
   {
-   "name": "Georgii Monakhov",
+   "name": "N Stetznov",
    "team": "WOL",
-   "pos": "F",
-   "gp": 3,
-   "g": 1,
-   "a": 4,
-   "pts": 5,
-   "pim": 22
-  },
-  {
-   "name": "Daniil Kosarev",
-   "team": "WOL",
-   "pos": "F",
-   "gp": 3,
-   "g": 1,
-   "a": 3,
+   "pos": "",
+   "gp": 2,
+   "g": 4,
+   "a": 0,
    "pts": 4,
-   "pim": 2
+   "pim": 4
   },
   {
    "name": "Fatih Faner",
@@ -141,14 +161,34 @@
    "pim": 0
   },
   {
-   "name": "Sergei Zhilov",
+   "name": "Konstantin Ryzhenko",
    "team": "WOL",
-   "pos": "",
-   "gp": 1,
+   "pos": "F",
+   "gp": 4,
+   "g": 2,
+   "a": 1,
+   "pts": 3,
+   "pim": 4
+  },
+  {
+   "name": "Haris Mrkva",
+   "team": "VUK",
+   "pos": "D",
+   "gp": 5,
    "g": 2,
    "a": 1,
    "pts": 3,
    "pim": 0
+  },
+  {
+   "name": "Petar Sarac",
+   "team": "WOL",
+   "pos": "D",
+   "gp": 5,
+   "g": 2,
+   "a": 1,
+   "pts": 3,
+   "pim": 4
   },
   {
    "name": "Taha Ergene",
@@ -161,6 +201,36 @@
    "pim": 0
   },
   {
+   "name": "Adnan Smajlovic",
+   "team": "VUK",
+   "pos": "D",
+   "gp": 5,
+   "g": 1,
+   "a": 2,
+   "pts": 3,
+   "pim": 10
+  },
+  {
+   "name": "Mak Dizdarevic",
+   "team": "VUK",
+   "pos": "F",
+   "gp": 5,
+   "g": 1,
+   "a": 2,
+   "pts": 3,
+   "pim": 0
+  },
+  {
+   "name": "Dimitrii Storozhev",
+   "team": "WOL",
+   "pos": "",
+   "gp": 3,
+   "g": 0,
+   "a": 3,
+   "pts": 3,
+   "pim": 0
+  },
+  {
    "name": "Furkan Senturk",
    "team": "BUZ",
    "pos": "D",
@@ -169,6 +239,16 @@
    "a": 3,
    "pts": 3,
    "pim": 0
+  },
+  {
+   "name": "Egor Nugmanov",
+   "team": "WOL",
+   "pos": "D",
+   "gp": 5,
+   "g": 0,
+   "a": 3,
+   "pts": 3,
+   "pim": 4
   },
   {
    "name": "Aleksandar Kozhuharov",
@@ -184,31 +264,21 @@
    "name": "Tarik Krehic",
    "team": "VUK",
    "pos": "F",
-   "gp": 3,
+   "gp": 4,
    "g": 2,
    "a": 0,
    "pts": 2,
-   "pim": 6
+   "pim": 13
   },
   {
-   "name": "Adnan Smajlovic",
+   "name": "Benjamin Vranesic",
    "team": "VUK",
    "pos": "D",
-   "gp": 3,
+   "gp": 5,
    "g": 1,
    "a": 1,
    "pts": 2,
-   "pim": 8
-  },
-  {
-   "name": "Dimitrii Storozhev",
-   "team": "WOL",
-   "pos": "",
-   "gp": 1,
-   "g": 0,
-   "a": 2,
-   "pts": 2,
-   "pim": 0
+   "pim": 20
   },
   {
    "name": "Maksim Dziuba",
@@ -231,20 +301,30 @@
    "pim": 6
   },
   {
-   "name": "Tamerlan Kamalov",
+   "name": "Dmitrii Pechenik",
    "team": "WOL",
-   "pos": "",
-   "gp": 1,
-   "g": 1,
-   "a": 0,
-   "pts": 1,
-   "pim": 4
+   "pos": "F",
+   "gp": 4,
+   "g": 0,
+   "a": 2,
+   "pts": 2,
+   "pim": 24
   },
   {
    "name": "Zafar Berkovac",
    "team": "VUK",
    "pos": "D",
    "gp": 1,
+   "g": 1,
+   "a": 0,
+   "pts": 1,
+   "pim": 0
+  },
+  {
+   "name": "Amar Bajramovic",
+   "team": "VUK",
+   "pos": "F",
+   "gp": 2,
    "g": 1,
    "a": 0,
    "pts": 1,
@@ -271,16 +351,6 @@
    "pim": 2
   },
   {
-   "name": "Benjamin Vranesic",
-   "team": "VUK",
-   "pos": "D",
-   "gp": 3,
-   "g": 1,
-   "a": 0,
-   "pts": 1,
-   "pim": 20
-  },
-  {
    "name": "Bogomil Dikov",
    "team": "BUL",
    "pos": "D",
@@ -293,16 +363,6 @@
   {
    "name": "Boris Genchev",
    "team": "BUL",
-   "pos": "F",
-   "gp": 3,
-   "g": 1,
-   "a": 0,
-   "pts": 1,
-   "pim": 0
-  },
-  {
-   "name": "Mak Dizdarevic",
-   "team": "VUK",
    "pos": "F",
    "gp": 3,
    "g": 1,
@@ -331,6 +391,26 @@
    "pim": 2
   },
   {
+   "name": "Tamerlan Kamalov",
+   "team": "WOL",
+   "pos": "",
+   "gp": 3,
+   "g": 1,
+   "a": 0,
+   "pts": 1,
+   "pim": 4
+  },
+  {
+   "name": "Rijad Pleho",
+   "team": "VUK",
+   "pos": "F",
+   "gp": 5,
+   "g": 1,
+   "a": 0,
+   "pts": 1,
+   "pim": 0
+  },
+  {
    "name": "Dino Cordalija",
    "team": "VUK",
    "pos": "F",
@@ -351,14 +431,14 @@
    "pim": 0
   },
   {
-   "name": "Dmitrii Pechenik",
-   "team": "WOL",
-   "pos": "F",
+   "name": "Emir Viden",
+   "team": "VUK",
+   "pos": "D",
    "gp": 2,
    "g": 0,
    "a": 1,
    "pts": 1,
-   "pim": 22
+   "pim": 2
   },
   {
    "name": "Dani Koric",
@@ -401,28 +481,18 @@
    "pim": 0
   },
   {
-   "name": "Amar Bajramovic",
-   "team": "VUK",
-   "pos": "F",
-   "gp": 1,
+   "name": "Ivan Girichev",
+   "team": "WOL",
+   "pos": "D",
+   "gp": 5,
    "g": 0,
-   "a": 0,
-   "pts": 0,
-   "pim": 0
+   "a": 1,
+   "pts": 1,
+   "pim": 5
   },
   {
    "name": "Dmitry Grachev",
    "team": "WOL",
-   "pos": "D",
-   "gp": 1,
-   "g": 0,
-   "a": 0,
-   "pts": 0,
-   "pim": 0
-  },
-  {
-   "name": "Emir Viden",
-   "team": "VUK",
    "pos": "D",
    "gp": 1,
    "g": 0,
@@ -452,16 +522,6 @@
   },
   {
    "name": "Omar Smajlovic",
-   "team": "WOL",
-   "pos": "D",
-   "gp": 1,
-   "g": 0,
-   "a": 0,
-   "pts": 0,
-   "pim": 0
-  },
-  {
-   "name": "Orhan Burazerovic",
    "team": "WOL",
    "pos": "D",
    "gp": 1,
@@ -511,14 +571,14 @@
    "pim": 0
   },
   {
-   "name": "Ahmed Zubanovic",
+   "name": "Eren Burazerovic",
    "team": "VUK",
    "pos": "D",
    "gp": 2,
    "g": 0,
    "a": 0,
    "pts": 0,
-   "pim": 2
+   "pim": 4
   },
   {
    "name": "Gleb Krotenko-Belchakov",
@@ -531,24 +591,24 @@
    "pim": 6
   },
   {
-   "name": "Konstantin Ryzhenko",
-   "team": "WOL",
-   "pos": "F",
-   "gp": 2,
-   "g": 0,
-   "a": 0,
-   "pts": 0,
-   "pim": 4
-  },
-  {
-   "name": "Nikita Garaev",
-   "team": "WOL",
-   "pos": "F",
+   "name": "Orhan Burazerovic",
+   "team": "VUK",
+   "pos": "D",
    "gp": 2,
    "g": 0,
    "a": 0,
    "pts": 0,
    "pim": 0
+  },
+  {
+   "name": "Ahmed Zubanovic",
+   "team": "VUK",
+   "pos": "D",
+   "gp": 3,
+   "g": 0,
+   "a": 0,
+   "pts": 0,
+   "pim": 2
   },
   {
    "name": "Alex Gyurkov",
@@ -601,59 +661,9 @@
    "pim": 0
   },
   {
-   "name": "Denis Alibegovic",
-   "team": "WOL",
-   "pos": "D",
-   "gp": 3,
-   "g": 0,
-   "a": 0,
-   "pts": 0,
-   "pim": 0
-  },
-  {
-   "name": "Egor Nugmanov",
-   "team": "WOL",
-   "pos": "D",
-   "gp": 3,
-   "g": 0,
-   "a": 0,
-   "pts": 0,
-   "pim": 2
-  },
-  {
-   "name": "Eldar Musovic",
-   "team": "VUK",
-   "pos": "F",
-   "gp": 3,
-   "g": 0,
-   "a": 0,
-   "pts": 0,
-   "pim": 0
-  },
-  {
    "name": "German Klevtsov",
    "team": "WOL",
    "pos": "F",
-   "gp": 3,
-   "g": 0,
-   "a": 0,
-   "pts": 0,
-   "pim": 0
-  },
-  {
-   "name": "Haris Mrkva",
-   "team": "VUK",
-   "pos": "D",
-   "gp": 3,
-   "g": 0,
-   "a": 0,
-   "pts": 0,
-   "pim": 0
-  },
-  {
-   "name": "Ivan Girichev",
-   "team": "WOL",
-   "pos": "D",
    "gp": 3,
    "g": 0,
    "a": 0,
@@ -671,16 +681,6 @@
    "pim": 0
   },
   {
-   "name": "Kio Mingasson",
-   "team": "VUK",
-   "pos": "F",
-   "gp": 3,
-   "g": 0,
-   "a": 0,
-   "pts": 0,
-   "pim": 4
-  },
-  {
    "name": "Kris Zhelev",
    "team": "BUL",
    "pos": "F",
@@ -691,39 +691,9 @@
    "pim": 0
   },
   {
-   "name": "Maksim Grishunin",
-   "team": "WOL",
-   "pos": "F",
-   "gp": 3,
-   "g": 0,
-   "a": 0,
-   "pts": 0,
-   "pim": 2
-  },
-  {
    "name": "Mehmet Akif Bacik",
    "team": "BUZ",
    "pos": "D",
-   "gp": 3,
-   "g": 0,
-   "a": 0,
-   "pts": 0,
-   "pim": 0
-  },
-  {
-   "name": "Petar Sarac",
-   "team": "WOL",
-   "pos": "D",
-   "gp": 3,
-   "g": 0,
-   "a": 0,
-   "pts": 0,
-   "pim": 4
-  },
-  {
-   "name": "Rijad Pleho",
-   "team": "VUK",
-   "pos": "F",
    "gp": 3,
    "g": 0,
    "a": 0,
@@ -759,6 +729,56 @@
    "a": 0,
    "pts": 0,
    "pim": 0
+  },
+  {
+   "name": "Eldar Musovic",
+   "team": "VUK",
+   "pos": "F",
+   "gp": 4,
+   "g": 0,
+   "a": 0,
+   "pts": 0,
+   "pim": 0
+  },
+  {
+   "name": "Nikita Garaev",
+   "team": "WOL",
+   "pos": "F",
+   "gp": 4,
+   "g": 0,
+   "a": 0,
+   "pts": 0,
+   "pim": 0
+  },
+  {
+   "name": "Denis Alibegovic",
+   "team": "WOL",
+   "pos": "D",
+   "gp": 5,
+   "g": 0,
+   "a": 0,
+   "pts": 0,
+   "pim": 0
+  },
+  {
+   "name": "Kio Mingasson",
+   "team": "VUK",
+   "pos": "F",
+   "gp": 5,
+   "g": 0,
+   "a": 0,
+   "pts": 0,
+   "pim": 4
+  },
+  {
+   "name": "Maksim Grishunin",
+   "team": "WOL",
+   "pos": "F",
+   "gp": 5,
+   "g": 0,
+   "a": 0,
+   "pts": 0,
+   "pim": 2
   }
  ],
  "goalies": [
@@ -771,6 +791,17 @@
    "sv": 61,
    "gaa": "1.33",
    "svp": ".938",
+   "so": 0
+  },
+  {
+   "name": "S Strenkrovsky",
+   "team": "WOL",
+   "gp": 2,
+   "sa": 58,
+   "ga": 4,
+   "sv": 54,
+   "gaa": "2.00",
+   "svp": ".931",
    "so": 0
   },
   {
@@ -807,6 +838,17 @@
    "so": 0
   },
   {
+   "name": "Tarik Mulabegovic",
+   "team": "VUK",
+   "gp": 4,
+   "sa": 59,
+   "ga": 13,
+   "sv": 46,
+   "gaa": "6.50",
+   "svp": ".780",
+   "so": 0
+  },
+  {
    "name": "Roman Lomakin",
    "team": "WOL",
    "gp": 1,
@@ -827,18 +869,7 @@
    "gaa": "10.37",
    "svp": ".744",
    "so": 0
-  },
-  {
-   "name": "Tarik Mulabegovic",
-   "team": "VUK",
-   "gp": 2,
-   "sa": 0,
-   "ga": 0,
-   "sv": 0,
-   "gaa": "-",
-   "svp": ".000",
-   "so": 0
   }
  ],
- "updated": "2026-12-26T06:16"
+ "updated": "2026-12-27T21:40"
 }

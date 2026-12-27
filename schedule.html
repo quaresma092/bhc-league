@@ -158,14 +158,14 @@ const AWAY=[['ihp','wol','Novi Sad'],['bul','buz','Bulgaria / Turkey']];
 const ROUND_GAMES={0:[[0,'20:00','vuk','bul',1],[1,'18:00','bul','buz',10],[2,'14:00','buz','vuk',2],[2,'18:00','bul','wol',6],[3,'10:00','buz','wol',7]]};
 const ROUND_NOTE={0:'<b>Schedule changed on 30 October.</b> IH Pro Stars games in Round 1 are cancelled. Vukovi – Wolves was moved to 5 December. Bulgaria Select – Buzadam Jolly moved to Sarajevo (Fri 18:00), Buzadam Jolly – Vukovi to Sat 14:00, Bulgaria Select – Wolves to Sat 18:00.'};
 // Отдельные матчи вне уикенда тура: тур → [дата, время, хозяин, гость, id матча, номер протокола, подпись]
-const EXTRA={0:['Sat 5 Dec','21:15','vuk','wol',4,6,'Moved game'],1:['Sat 26 Dec','13:00','vuk','wol',14,7,'First game']};
+const EXTRA={0:['Sat 5 Dec','21:15','vuk','wol',4,6,'Moved game'],1:['Sat 26 Dec','13:00','vuk','wol',14,7,'First game'],2:['Sun 27 Dec','9:45','wol','vuk',24,8,'First game']};
 const extra=i=>{const e=EXTRA[i];return e?`<div class="away one"><div class="lbl">${e[6]}<small>${e[0]} · Sarajevo</small></div>${game(e[4],e[1],e[2],e[3],'',e[5])}</div>`:''};
 // 12.11: туры 2 и 3 перенесены (декабрь / январь, Нови-Сад или Стамбул), дат пока нет → tba
 const ROUNDS=[{s:'2026-10-29',m:'October',city:'Sarajevo'},{tba:'December',was:'12–15 November'},{tba:'January',was:'17–20 December'}];
 const TBA_CITY='Novi Sad or Istanbul';
 const DOW=['Thu','Fri','Sat','Sun'];
 // Результаты: номер матча → [хозяин, гость, 'OT'|'SO'|'']
-const RES={4:[4,5,''],7:[15,1,''],6:[2,5,''],2:[6,1,''],10:[2,20,''],1:[5,1,'']};
+const RES={24:[3,2,''],14:[2,10,''],4:[4,5,''],7:[15,1,''],6:[2,5,''],2:[6,1,''],10:[2,20,''],1:[5,1,'']};
 
 const team=(k,g,w)=>{const t=T[k];return `<div class="team"><div class="lg">${t.lg?`<img src="${t.lg}" alt="">`:`<i>BA</i>`}</div><div class="nm">${t.n}<small>${t.c}</small></div>${g==null?'':`<b class="g${w?' w':''}">${g}</b>`}</div>`};
 const game=(no,time,h,a,where,label)=>{const r=RES[no];return `<${r?'a href="games/g'+String(no).padStart(3,'0')+'.html"':'div'} class="game" data-t="${h} ${a}"><div class="t"><b>${time}</b><span>Game ${label||no}${where?' · '+where:''}</span></div>${team(h,r&&r[0],r&&r[0]>r[1])}<div class="vs">${r?'FINAL'+(r[2]?' · '+r[2]:''):'VS'}</div>${team(a,r&&r[1],r&&r[1]>r[0])}${r?'<span class="more">Game summary →</span></a>':'</div>'}`};
