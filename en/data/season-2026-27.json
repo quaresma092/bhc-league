@@ -748,15 +748,6 @@
       "ep": "https://www.eliteprospects.com/player/1087896/omar-smajlovic"
     },
     {
-      "id": "bel-burazerovic-orhan",
-      "team": "bel",
-      "name": "Orhan Burazerovic",
-      "position": "D",
-      "born": 2010,
-      "previousClub": "HK Stari Grad Vukovi",
-      "ep": "https://www.eliteprospects.com/player/1137094/orhan-burazerovic"
-    },
-    {
       "id": "bel-shchenkov-sergei",
       "team": "bel",
       "name": "Sergei Shchenkov",
@@ -1177,6 +1168,15 @@
       "name": "Arman Bajramovic",
       "position": "G",
       "born": 2009
+    },
+    {
+      "id": "sar-burazerovic-orhan",
+      "team": "sar",
+      "name": "Orhan Burazerovic",
+      "position": "D",
+      "born": 2010,
+      "previousClub": "Wolves",
+      "ep": "https://www.eliteprospects.com/player/1137094/orhan-burazerovic"
     },
     {
       "id": "bel-zhilov-sergei",
@@ -2286,7 +2286,7 @@
           "bel-lomakin-roman",
           "bel-smajlovic-omar",
           "bel-omeragic-hamza",
-          "bel-burazerovic-orhan",
+          "sar-burazerovic-orhan",
           "bel-giusti-gianni",
           "bel-nugmanov-egor",
           "bel-alibegovic-denis",
@@ -3277,7 +3277,7 @@
           "sar-burazerovic-eren",
           "sar-dizdarevic-mak",
           "sar-mingasson-kio",
-          "bel-burazerovic-orhan"
+          "sar-burazerovic-orhan"
         ],
         "away": [
           "bel-strenkovsky-sevastyan",

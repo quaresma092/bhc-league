@@ -351,7 +351,7 @@ def player_page(data, p, tm, sk, gk):
         A = sum(1 for e in g.get('events', []) if e.get('type') == 'goal' and p['id'] in e.get('assists', []))
         PIM = sum(int(e.get('minutes', 0)) for e in g.get('events', []) if e.get('type') == 'penalty' and e.get('player') == p['id'])
         log += (f'<tr><td>{game_date(g)}</td><td>{"vs" if side == "home" else "@"} <a href="../teams/{o["slug"]}.html">{esc(o["name"])}</a></td>'
-                f'<td>{result_link(g, p["team"])}</td><td>{G}</td><td>{A}</td><td>{G + A}</td><td>{PIM}</td></tr>')
+                f'<td>{result_link(g, g[side])}</td><td>{G}</td><td>{A}</td><td>{G + A}</td><td>{PIM}</td></tr>')
     log_html = (f'<div class="tbl"><table><thead><tr><th>Date</th><th>Opponent</th><th>Result</th><th>G</th><th>A</th><th>PTS</th><th>PIM</th></tr></thead><tbody>{log}</tbody></table></div>'
                 if log else '<div class="empty">Game log appears after the player’s first game.</div>')
     body = f'''<section class="page-head"><div class="wrap th-head">
