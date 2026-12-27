@@ -36,8 +36,8 @@ def text(s):
 NAMES = {'bulgaria': 230379, 'buzadam': 230380, 'vukovi': 230378, 'ih pro': 230381, 'wolves': 230382}   # название на MSO → id команды MSO
 
 def mso_games(page):
-    """Завершённые матчи: номер протокола → (id команды MSO хозяев, гостей, голы хозяев, гостей, REG|OT|SO, дата)."""
-    out, day = {}, ''
+    """Завершённые матчи: (номер протокола, (id команды MSO хозяев, гостей, голы хозяев, гостей, REG|OT|SO, дата))."""
+    out, day = [], ''   # список, а не словарь: на MSO номер протокола бывает повторён (006 — и 05.12, и 26.12)
     for kind, row in re.findall(r'<tr class="(day-row|detail[^"]*)"[^>]*>(.*?)</tr>', page, re.S):
         if kind == 'day-row':   # «Friday October 30, 2026» → 2026-10-30
             try: day = datetime.datetime.strptime(text(row), '%A %B %d, %Y').date().isoformat()
@@ -59,7 +59,7 @@ def mso_games(page):
             continue
         ex = text(extra.group(1)).upper() if extra else ''
         res = 'SO' if 'SO' in ex or 'SHOOT' in ex else 'OT' if 'OT' in ex else 'REG'
-        out[int(num.group(1))] = (int(teams[0]), int(teams[-1]), int(h), int(a), res, day)
+        out.append((int(num.group(1)), (int(teams[0]), int(teams[-1]), int(h), int(a), res, day)))
     return out
 
 def rows(page):
@@ -92,10 +92,10 @@ def main():
     found = mso_games(sched)
     if not found:
         log('⚠ на MSO не разобран ни один завершённый матч — похоже, изменилась вёрстка расписания')
-    for n, (mh, ma, gh, ga, res, day) in sorted(found.items()):
+    for n, (mh, ma, gh, ga, res, day) in sorted(found):
         pair = {ours.get(mh), ours.get(ma)}
         g = games.get(f'G{n:03d}')
-        if not g or {g['home'], g['away']} != pair:   # номера на MSO могли поменять (перенос, отмена) — ищем по паре команд и дате
+        if not g or {g['home'], g['away']} != pair or (g.get('date') and day and g['date'] != day):   # номера на MSO могли поменять (перенос, отмена) — ищем по паре команд и дате
             g = next((x for x in data['games'] if {x['home'], x['away']} == pair and x.get('date') == day and x.get('status') != 'cancelled'), None)
         if not g:
             log(f'⚠ матч MSO {n:03d} ({day}) не нашёлся в расписании — пропущен'); continue

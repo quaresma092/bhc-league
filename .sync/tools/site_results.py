@@ -58,7 +58,7 @@ def results_fill(p, s):
     fold = lambda x: unicodedata.normalize('NFKD', x.replace('ı', 'i')).encode('ascii', 'ignore').decode().lower()
     abbr = {t.get('abbr'): t['id'] for t in season.get('teams', [])}
     pid = {(p['team'], fold(p['name'])): p['id'] for p in season.get('players', [])}
-    MSO_NAMES = {'Vladimir Lavrichenko': 'Vladimir Lavrenchenko'}   # написание на MSO → правильное (владелец 12.11)
+    MSO_NAMES = {'Vladimir Lavrichenko': 'Vladimir Lavrenchenko', 'S Strenkrovsky': 'Sevastyan Strenkovsky', 'N Stetznov': 'N. Stetznov'}   # написание на MSO → правильное (владелец 12.11)
     def plink(name, team):   # игрок MSO → страница игрока, если нашёлся в ростере
         name = MSO_NAMES.get(name, name)
         i = pid.get((abbr.get(team), fold(name)))
